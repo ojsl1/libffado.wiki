@@ -1,1 +1,0 @@
-After cloning the git repo run `git svn rebase`
